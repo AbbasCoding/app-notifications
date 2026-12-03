@@ -1,4 +1,4 @@
 {
-  "server_url": "https://YOUR-DOMAIN.COM/api.php",
+  "server_url": "https://abc.n-cpanel.xyz/notification/api.php",
   "api_token": "CHANGE_THIS_TO_A_LONG_RANDOM_TOKEN"
 }
