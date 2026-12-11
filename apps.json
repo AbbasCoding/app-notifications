@@ -1,0 +1,25 @@
+{
+  "apps": [
+    {
+      "id": 1,
+      "name": "بازی فکری و سرگرمی",
+      "description": "یک بازی جذاب برای تقویت هوش و سرگرمی روزانه.",
+      "image": "https://example.com/game.png",
+      "url": "https://myket.ir/app/your.game"
+    },
+    {
+      "id": 2,
+      "name": "ابزار امنیت گوشی",
+      "description": "ابزاری کاربردی برای بررسی امنیت و وضعیت گوشی.",
+      "image": "https://example.com/security.png",
+      "url": "https://myket.ir/app/your.security"
+    },
+    {
+      "id": 3,
+      "name": "ابزار کاربردی اندروید",
+      "description": "مجموعه‌ای از امکانات کاربردی برای کاربران اندروید.",
+      "image": "https://example.com/tools.png",
+      "url": "https://myket.ir/app/your.tools"
+    }
+  ]
+}
